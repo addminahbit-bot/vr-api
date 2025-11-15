@@ -1,0 +1,14 @@
+GET http://localhost:8899/api/auth/
+###
+
+GET http://localhost:8899/api/post/
+###
+
+GET http://localhost:8899/api/comment/
+Content-Type: application/json
+
+{
+    "idntity" : "andy@cc21.web",
+    "password": "a1234"
+}
+###
